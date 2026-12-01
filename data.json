@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-11-30T15:09:28.154904+00:00",
+  "generatedAt": "2026-12-01T06:29:13.586068+00:00",
   "renewalWindows": [
     30,
     90
   ],
   "certificateCount": 1,
   "totalActiveUsers": 49,
-  "compliant": 28,
-  "nonCompliant": 21,
+  "compliant": 26,
+  "nonCompliant": 23,
   "nonComplianceReasons": {
-    "lapsedAtLeastOne": 6,
+    "lapsedAtLeastOne": 8,
     "missingAtLeastOne": 15
   },
   "renewalsDue": {
-    "30": 10,
-    "90": 11
+    "30": 7,
+    "90": 8
   },
   "certificates": [
     {
       "id": "67850414324f319f63d45b49",
       "label": "Workplace Safety",
-      "compliant": 28,
-      "lapsed": 6,
+      "compliant": 26,
+      "lapsed": 8,
       "missing": 15
     }
   ]
