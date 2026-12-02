@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:29:13.586068+00:00",
+  "generatedAt": "2026-12-02T04:01:31.325939+00:00",
   "renewalWindows": [
     30,
     90
@@ -13,7 +13,7 @@
     "missingAtLeastOne": 15
   },
   "renewalsDue": {
-    "30": 7,
+    "30": 8,
     "90": 8
   },
   "certificates": [
